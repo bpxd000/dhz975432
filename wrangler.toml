@@ -1,0 +1,9 @@
+# Cloudflare Pages config for bpxd000/dhz975432 (智能导航站)
+name = "dhz975432"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "."
+
+# functions/api/config.js and functions/api/links.js both read env.NAV_DB
+[[kv_namespaces]]
+binding = "NAV_DB"
+id = "ad7ae39409c44a5db0174d66ab00bd55"
